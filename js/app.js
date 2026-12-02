@@ -602,7 +602,7 @@ if (contatoForm && contatoFeedback) {
 
     contatoFeedback.classList.add("d-none");
     mostrarAlerta(
-      "Formulário validado com sucesso! Nossa equipe fará contato com você em breve.",
+      "Formulário validado com sucesso! Nossa equipe entrará em contato com você em breve.",
       { tipo: "sucesso" },
     );
 
