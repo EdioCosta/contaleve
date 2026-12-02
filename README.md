@@ -2,6 +2,14 @@ ContaLeve
 ContaLeve é um projeto acadêmico de desenvolvimento front-end que propõe uma plataforma digital simples para ajudar pessoas a organizar suas finanças pessoais. A interface foi pensada para quem deseja acompanhar entradas, saídas e saldo sem depender de planilhas complexas ou de conhecimentos específicos de finanças.
 O projeto foi desenvolvido com HTML5, CSS3, Bootstrap 5 e JavaScript puro, com foco em uma experiência visual intuitiva, responsiva e fácil de usar.
 
+## 🚀 Acesse o projeto
+
+A aplicação ContaLeve está disponível online e pode ser acessada diretamente pelo navegador, sem necessidade de instalação.
+
+🔗 **Acessar ContaLeve:** https://contaleve.cultiviit.com.br/
+
+A aplicação foi publicada utilizando o **Coolify**, permitindo a demonstração das páginas institucionais e das funcionalidades do painel financeiro.
+
 Objetivo
 Demonstrar a construção de um site institucional com páginas interligadas e um painel financeiro funcional, aplicando os conceitos de estruturação semântica, estilização, responsividade, manipulação do DOM, eventos JavaScript, validação de formulários e persistência de dados no navegador.
 Funcionalidades
